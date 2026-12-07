@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Симулятор сборки электроцепей</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+<div class="detail">
+	<div><h1>Меню выбора деталей</h1></div>
+	<div class="menu">
+	<div class="detail1 size2" data-title="Провод на две условные единицы"><img src="pin20.png" class="pin2 menu_d" id="pin2"></div>
+	<div class="detail2" data-title="Провод на три условные единицы"><img src="pin30.png" class="pin3 menu_d size3" id="pin3"></div>
+	<div class="detail3" data-title="Провод на четыре условные единицы"><img src="pin40.png"  class="pin4 menu_d size4" id="pin4"></div>
+	<div class="detail4" data-title="Провод на пять условных единиц"><img src="pin50.png" class="pin5 menu_d size5" id="pin5"></div>
+	<div class="detail5" data-title="Провод на шесть условных единиц"><img src="pin60.png" class="pin6 menu_d size6" id="pin6"></div>
+	<div class="detail6" data-title="Батарея"><img src="battery0.png" class="battery menu_d size3" id="pin7"></div>
+	<div class="detail7" data-title="Лампа 2.5 Вольта"><img src="lamp0.png" class="lamp menu_d size3" id="lamp"></div>
+	<div class="detail8" data-title="Выключатель"><img src="key0.png" class="key menu_d open size3" id="key"></div>
+	<div class="detail9" data-title="Геркон (магнитокправляемый контакт)"><img src="gerkon0.png" class="gerkon menu_d size3" id="gerkon"></div>
+	<div class="detail10" data-title="Магнит"><img src="magnet0.png" class="magnet menu_d size3" id="magnet"></div>
+	<div class="detail11" data-title="Электромотор"><img src="motor0.png" class="motor menu_d size3" id="motor"></div>
+	</div>
+	<input type="button" value="turn on" class="start">
+	<input type="button" value="reset" class="reset">
+</div>
+<div class="scheme" id="target">
+<div class="empty">
+	<table class="matrix">
+	<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+	<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+	<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+	<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+	<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+	<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+	<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+	<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+	<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+	<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
+</div>
+<div class="modal">
+<div class="content">
+<h1>Расположение деталей</h1>
+<p>Выберите столбик:</p><br>
+<select class="select" id="column">
+	<option>1</option>
+	<option>2</option>
+	<option>3</option>
+	<option>4</option>
+	<option>5</option>
+	<option>6</option>
+	<option>7</option>
+	<option>8</option>
+	<option>9</option>
+	<option>10</option>
+</select>
+<p>Выберите строку:</p><br>
+<select class="select" id="row">
+	<option>1</option>
+	<option>2</option>
+	<option>3</option>
+	<option>4</option>
+	<option>5</option>
+	<option>6</option>
+	<option>7</option>
+	<option>8</option>
+	<option>9</option>
+	<option>10</option>
+</select><br>
+<input type="button" value="activate" class="closed"><br>
+<input type="button" value="close" class="close">
+</div>
+</div>
+<script src="program.js"></script>
+</body>
+</html>

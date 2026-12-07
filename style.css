@@ -1,0 +1,279 @@
+.detail {
+	width: 20%;
+	height: 100%;
+	border: 1px solid black;
+	position: absolute;
+	margin: 0px;
+	left: 0%;
+	top: 0%;
+   overflow-x: scroll;
+}
+.scheme {
+	width: 80%;
+	height: 100%;
+	left: 20%;
+	top: 0%;
+	position: absolute;
+	border: 1px solid black;
+	margin: 0px;
+   overflow-x: scroll;
+   overflow-y: scroll;
+}
+body {
+	padding: 0px;
+}
+.menu {
+	margin: 10px;
+	padding: 10px;
+}
+img {
+	width: 100%;
+	height: 100%;
+	z-index: -1;
+}
+.menu_d{
+}
+.pin2 {
+	height: 25px;
+	width: 50px;
+}
+ .detail1:hover::after {
+    content: attr(data-title); /* Выводим текст */
+    position: absolute; /* Абсолютное позиционирование */
+    left: 100px; top: 80px; /* Положение подсказки */
+    z-index: 1; /* Отображаем подсказку поверх других элементов */
+    background: rgba(255,255,255,0.9); /* Полупрозрачный цвет фона */
+    font-family: Arial, sans-serif; /* Гарнитура шрифта */
+    font-size: 11px; /* Размер текста подсказки */
+    padding: 5px 10px; /* Поля */
+    border: 1px solid #333; /* Параметры рамки */
+    width: 50px;
+    height: 50px;
+}
+.pin3 {
+	height: 25px;
+	width: 75px;
+}
+ .detail2:hover::after {
+    content: attr(data-title); /* Выводим текст */
+    position: absolute; /* Абсолютное позиционирование */
+    left: 130px; top: 110px; /* Положение подсказки */
+    z-index: 1; /* Отображаем подсказку поверх других элементов */
+    background: rgba(255,255,255,0.9); /* Полупрозрачный цвет фона */
+    font-family: Arial, sans-serif; /* Гарнитура шрифта */
+    font-size: 11px; /* Размер текста подсказки */
+    padding: 5px 10px; /* Поля */
+    border: 1px solid #333; /* Параметры рамки */
+    width: 50px;
+    height: 50px;
+}
+.pin4 {
+	height: 25px;
+	width: 100px;
+}
+ .detail3:hover::after {
+    content: attr(data-title); /* Выводим текст */
+    position: absolute; /* Абсолютное позиционирование */
+    left: 180px; top: 150px; /* Положение подсказки */
+    z-index: 1; /* Отображаем подсказку поверх других элементов */
+    background: rgba(255,255,255,0.9); /* Полупрозрачный цвет фона */
+    font-family: Arial, sans-serif; /* Гарнитура шрифта */
+    font-size: 11px; /* Размер текста подсказки */
+    padding: 5px 10px; /* Поля */
+    border: 1px solid #333; /* Параметры рамки */
+    width: 50px;
+    height: 60px;
+}
+.pin5 {
+	height: 25px;
+	width: 125px;
+}
+ .detail4:hover::after {
+    content: attr(data-title); /* Выводим текст */
+    position: absolute; /* Абсолютное позиционирование */
+    left: 190px; top: 175px; /* Положение подсказки */
+    z-index: 1; /* Отображаем подсказку поверх других элементов */
+    background: rgba(255,255,255,0.9); /* Полупрозрачный цвет фона */
+    font-family: Arial, sans-serif; /* Гарнитура шрифта */
+    font-size: 11px; /* Размер текста подсказки */
+    padding: 5px 10px; /* Поля */
+    border: 1px solid #333; /* Параметры рамки */
+    width: 50px;
+    height: 50px;
+}
+.pin6 {
+	height: 25px;
+	width: 150px;
+}
+ .detail5:hover::after {
+    content: attr(data-title); /* Выводим текст */
+    position: absolute; /* Абсолютное позиционирование */
+    left: 200px; top: 210px; /* Положение подсказки */
+    z-index: 1; /* Отображаем подсказку поверх других элементов */
+    background: rgba(255,255,255,0.9); /* Полупрозрачный цвет фона */
+    font-family: Arial, sans-serif; /* Гарнитура шрифта */
+    font-size: 11px; /* Размер текста подсказки */
+    padding: 5px 10px; /* Поля */
+    border: 1px solid #333; /* Параметры рамки */
+    width: 50px;
+    height: 50px;
+}
+.battery {
+   height: 25px;
+   width: 75px;
+}
+ .detail6:hover::after {
+    content: attr(data-title); /* Выводим текст */
+    position: absolute; /* Абсолютное позиционирование */
+    left: 130px; top: 270px; /* Положение подсказки */
+    z-index: 1; /* Отображаем подсказку поверх других элементов */
+    background: rgba(255,255,255,0.9); /* Полупрозрачный цвет фона */
+    font-family: Arial, sans-serif; /* Гарнитура шрифта */
+    font-size: 11px; /* Размер текста подсказки */
+    padding: 5px 10px; /* Поля */
+    border: 1px solid #333; /* Параметры рамки */
+    width: 50px;
+    height: 10px;
+}
+.lamp {
+   height: 25px;
+   width: 75px;
+}
+ .detail7:hover::after {
+    content: attr(data-title); /* Выводим текст */
+    position: absolute; /* Абсолютное позиционирование */
+    left: 130px; top: 290px; /* Положение подсказки */
+    z-index: 1; /* Отображаем подсказку поверх других элементов */
+    background: rgba(255,255,255,0.9); /* Полупрозрачный цвет фона */
+    font-family: Arial, sans-serif; /* Гарнитура шрифта */
+    font-size: 11px; /* Размер текста подсказки */
+    padding: 5px 10px; /* Поля */
+    border: 1px solid #333; /* Параметры рамки */
+    width: 50px;
+    height: 35px;
+}
+.key {
+   height: 25px;
+   width: 75px;
+}
+ .detail8:hover::after {
+    content: attr(data-title); /* Выводим текст */
+    position: absolute; /* Абсолютное позиционирование */
+    left: 130px; top: 330px; /* Положение подсказки */
+    z-index: 1; /* Отображаем подсказку поверх других элементов */
+    background: rgba(255,255,255,0.9); /* Полупрозрачный цвет фона */
+    font-family: Arial, sans-serif; /* Гарнитура шрифта */
+    font-size: 11px; /* Размер текста подсказки */
+    padding: 5px 10px; /* Поля */
+    border: 1px solid #333; /* Параметры рамки */
+    width: 70px;
+    height: 10px;
+}
+.gerkon {
+   height: 25px;
+   width: 75px;
+}
+ .detail9:hover::after {
+    content: attr(data-title); /* Выводим текст */
+    position: absolute; /* Абсолютное позиционирование */
+    left: 130px; top: 360px; /* Положение подсказки */
+    z-index: 1; /* Отображаем подсказку поверх других элементов */
+    background: rgba(255,255,255,0.9); /* Полупрозрачный цвет фона */
+    font-family: Arial, sans-serif; /* Гарнитура шрифта */
+    font-size: 11px; /* Размер текста подсказки */
+    padding: 5px 10px; /* Поля */
+    border: 1px solid #333; /* Параметры рамки */
+    width: 120px;
+    height: 35px;
+}
+.magnet {
+   height: 25px;
+   width: 75px;
+}
+ .detail10:hover::after {
+    content: attr(data-title); /* Выводим текст */
+    position: absolute; /* Абсолютное позиционирование */
+    left: 130px; top: 390px; /* Положение подсказки */
+    z-index: 1; /* Отображаем подсказку поверх других элементов */
+    background: rgba(255,255,255,0.9); /* Полупрозрачный цвет фона */
+    font-family: Arial, sans-serif; /* Гарнитура шрифта */
+    font-size: 11px; /* Размер текста подсказки */
+    padding: 5px 10px; /* Поля */
+    border: 1px solid #333; /* Параметры рамки */
+    width: 40px;
+    height: 10px;
+}
+.motor {
+   height: 25px;
+   width: 75px;
+}
+ .detail11:hover::after {
+    content: attr(data-title); /* Выводим текст */
+    position: absolute; /* Абсолютное позиционирование */
+    left: 130px; top: 420px; /* Положение подсказки */
+    z-index: 1; /* Отображаем подсказку поверх других элементов */
+    background: rgba(255,255,255,0.9); /* Полупрозрачный цвет фона */
+    font-family: Arial, sans-serif; /* Гарнитура шрифта */
+    font-size: 11px; /* Размер текста подсказки */
+    padding: 5px 10px; /* Поля */
+    border: 1px solid #333; /* Параметры рамки */
+    width: 80px;
+    height: 10px;
+}
+h1 {
+   margin-left: 10px;
+}
+td{
+   border: 1px solid black;
+}
+
+table {
+   border-collapse: collapse;
+   width: 250px;
+   height: 250px;
+}
+.matrix {
+   position: absolute;
+   left: 500px;
+   top: 100px;
+}
+.drag {
+   opacity: 0.9;
+}
+.rotated {}
+.detail_for_scheme {z-index: 0}
+
+.modal {
+   pointer-events: none; 
+  opacity: 0;
+   position: fixed;
+  z-index: -1;
+   left: 0;
+   top: 0;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 100vw;
+   height: 100vh;
+   padding: 30px;
+   background-color: rgba(0, 0, 0, 0);
+  transition: opacity .3s, background-color .5s;
+  z-index: 30;
+}
+.opened {
+   opacity: 1;
+   pointer-events: all;
+  z-index: 1;
+   background-color: rgba(0, 0, 0, 0.5);
+}
+.content {
+   overflow: auto;
+   width: 100%; 
+  height: 100%; 
+  max-width: 500px; 
+  max-height: 400px;
+   padding: 20px;
+  background-color: #fff;
+  border-radius: 3px;
+  z-index: 30;
+}
